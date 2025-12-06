@@ -1,0 +1,32 @@
+/* full green bar */
+.custom-navbar {
+  background-color: #1b7a2b;
+  padding: 6px 0;
+}
+
+.navbar-nav {
+  gap: 25px;        
+  font-weight: 500;
+}
+
+/* normal menu links */
+.navbar-nav .nav-link {
+  color: white !important;
+  font-size: 14px;
+}
+
+.dropdown-toggle::after {
+  color: white;
+}
+
+/* .active-pill {
+  background-color: black;
+  padding: 6px 20px;
+  border-radius: 20px;
+  color: white !important;
+} */
+
+.navbar-nav .nav-link:hover {
+  opacity: 0.7;
+  color: #ffffff !important;
+}
